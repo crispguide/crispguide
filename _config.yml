@@ -1,0 +1,6 @@
+title: "Crisp Guide"
+description: "Programming and Life notes"
+theme: minima
+permalink: /:categories/:title/
+markdown: kramdown
+highlighter: rouge
