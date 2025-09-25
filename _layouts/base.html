@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang | default: 'en' }}">
 
+  <head>
+    <link rel="stylesheet" href="{{ '/assets/css/copy-code.css' | relative_url }}">
+    <script src="{{ '/assets/js/copy-code.js' | relative_url }}"></script>
+  </head>
+
   {%- include head.html -%}
 
   <body>
