@@ -1,0 +1,52 @@
+pre {
+  position: relative;
+  background: #1e1e1e; /* VS Code dark */
+  color: #d4d4d4;
+  padding: 1rem 1rem 1rem 2rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  counter-reset: line;
+  font-family: "Fira Code", monospace;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+pre code {
+  display: block;
+  white-space: pre;
+}
+
+pre code span {
+  display: block;
+  counter-increment: line;
+  padding-left: 0.5rem;
+}
+
+pre code span::before {
+  content: counter(line);
+  display: inline-block;
+  width: 2rem;
+  margin-left: -2rem;
+  text-align: right;
+  color: #858585;
+  user-select: none;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: #0e639c; /* VS Code blue */
+  color: #fff;
+  border: none;
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  opacity: 0.85;
+  transition: opacity 0.2s;
+}
+
+.copy-btn:hover {
+  opacity: 1;
+}
