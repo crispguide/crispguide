@@ -1,20 +1,23 @@
-/* assets/css/copy-code.css */
+/* Dark themed code block */
 pre {
   position: relative;
-  background: #1e1e1e;
-  color: #d4d4d4;
+  background: #1e1e1e !important;  /* override sky blue */
+  color: #d4d4d4 !important;
   padding: 1rem;
   border-radius: 8px;
   overflow-x: auto;
   font-family: "Fira Code", "Source Code Pro", monospace;
   font-size: 14px;
   line-height: 1.6;
+  margin: 1.5rem 0;
 }
 
-/* Keep code's own spans (from Rouge) intact for highlighting */
+/* Ensure code inherits dark colors */
 pre code {
   display: block;
   white-space: pre;
+  background: transparent !important;
+  color: inherit !important;
 }
 
 /* Copy button */
@@ -23,14 +26,16 @@ pre code {
   top: 8px;
   right: 8px;
   background: #0e639c;
-  color: #fff;
+  color: #fff !important;
   border: none;
   padding: 4px 8px;
   font-size: 12px;
   border-radius: 4px;
   cursor: pointer;
-  opacity: 0.95;
+  opacity: 0.9;
   transition: opacity 0.15s ease;
 }
 
-.copy-btn:hover { opacity: 1; }
+.copy-btn:hover {
+  opacity: 1;
+}
