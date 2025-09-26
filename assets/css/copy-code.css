@@ -1,22 +1,60 @@
-/* Force dark theme for all code blocks and inline code */
+/* ===== Dark code block background ===== */
 pre, pre code, code, .highlight, .highlight pre, .highlight code, code.highlighter-rouge {
-  background-color: #1e1e1e !important; /* dark background */
-  color: #d4d4d4 !important;             /* light text */
+  background-color: #1e1e1e !important; /* dark black background */
+  color: #d4d4d4 !important;             /* default light text */
   border-radius: 8px;
+  padding: 1rem;
+  overflow-x: auto;
+  font-family: "Fira Code", "Source Code Pro", monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 1.5rem 0;
 }
 
-/* Syntax highlighting (VS Code style) */
+/* ===== Syntax highlighting colors ===== */
 .highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr {
-  color: #569cd6 !important; /* keywords like public, class */
+  color: #569CD6 !important;  /* keywords like public, class, return */
 }
-.highlight .nc, .highlight .nn { color: #4ec9b0 !important; } /* class names */
-.highlight .s, .highlight .s1, .highlight .s2 { color: #ce9178 !important; } /* strings */
-.highlight .n, .highlight .na, .highlight .nb { color: #9cdcfe !important; } /* variables */
-.highlight .mi, .highlight .mf { color: #b5cea8 !important; } /* numbers */
-.highlight .o { color: #d4d4d4 !important; } /* operators */
-.highlight .c, .highlight .cm, .highlight .c1 { color: #6a9955 !important; } /* comments */
 
-/* Copy button */
+.highlight .nc, .highlight .nn {
+  color: #4EC9B0 !important;  /* class names, namespaces */
+}
+
+.highlight .s, .highlight .s1, .highlight .s2 {
+  color: #CE9178 !important;  /* strings */
+}
+
+.highlight .n, .highlight .na, .highlight .nb {
+  color: #9CDCFE !important;  /* variables, function names */
+}
+
+.highlight .mi, .highlight .mf {
+  color: #B5CEA8 !important;  /* numbers */
+}
+
+.highlight .o {
+  color: #D4D4D4 !important;  /* operators */
+}
+
+.highlight .c, .highlight .cm, .highlight .c1, .highlight .cp {
+  color: #6A9955 !important;  /* comments */
+  font-style: italic;
+}
+
+.highlight .err {
+  background-color: #F44747 !important; /* errors/warnings */
+  color: #FFFFFF !important;
+}
+
+/* ===== Inline code styling ===== */
+code {
+  padding: 2px 4px;
+  border-radius: 4px;
+  background-color: #2d2d2d !important; /* slightly lighter for inline code */
+  color: #E6E6E6 !important;
+}
+
+/* ===== Copy button ===== */
 .copy-btn {
   position: absolute;
   top: 8px;
@@ -31,4 +69,7 @@ pre, pre code, code, .highlight, .highlight pre, .highlight code, code.highlight
   opacity: 0.95;
   transition: opacity 0.15s ease;
 }
-.copy-btn:hover { opacity: 1; }
+
+.copy-btn:hover {
+  opacity: 1;
+}
