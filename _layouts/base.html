@@ -1,33 +1,25 @@
-<!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+---
+layout: base
+---
 
-  <head>
-  {{ content_for_head }}
-  
-  <!-- YOUR CUSTOM CSS -->
-  <link rel="stylesheet" href="{{ '/assets/css/copy-code.css' | relative_url }}">
-  
-  <!-- YOUR CUSTOM JS -->
-  <script src="{{ '/assets/js/copy-code.js' | relative_url }}"></script>
-</head>
+<article class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title | escape }}</h1>
+    <p class="post-meta">
+      {{ page.date | date: "%b %-d, %Y" }}
+      {%- if page.author -%}
+        • {{ page.author }}
+      {%- endif -%}
+    </p>
+  </header>
 
+  <div class="post-content">
+    {{ content }}
+  </div>
 
-  
-
-  <body>
-
-    {%- include header.html -%}
-
-    <main class="page-content" aria-label="Content">
-      <div class="wrapper">
-        {{ content }}
-      </div>
-    </main>
-
-    {%- include footer.html -%}
-
-    {%- include sub-footer.html -%}
-
-  </body>
-
-</html>
+  {%- comment -%}
+    Removed comments.html include to avoid GitHub Pages build failure.
+    If you want comments, re-add:
+    {%- include comments.html -%}
+  {%- endcomment -%}
+</article>
