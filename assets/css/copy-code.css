@@ -1,41 +1,68 @@
-/* Dark themed code block */
+/* Dark code block background */
 pre {
   position: relative;
-  background: #1e1e1e !important;
-  color: #FFFFFF !important;
+  background: #1e1e1e;
+  color: #d4d4d4;
   padding: 1rem;
   border-radius: 8px;
   overflow-x: auto;
   font-family: "Fira Code", "Source Code Pro", monospace;
   font-size: 14px;
   line-height: 1.6;
-  margin: 1.5rem 0;
 }
 
-/* Ensure code inherits dark colors */
+/* Code text */
 pre code {
   display: block;
   white-space: pre;
-  background: transparent !important;
-  color: inherit !important;
+  color: #d4d4d4; /* default light gray */
 }
 
-/* Copy button */
+/* ===== Syntax highlighting overrides (Rouge) ===== */
+.highlight .k, /* keyword */
+.highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr {
+  color: #569cd6; /* e.g. public, class, return */
+}
+
+.highlight .nc, /* class name */
+.highlight .nn { 
+  color: #4ec9b0;
+}
+
+.highlight .s, .highlight .s1, .highlight .s2 { 
+  color: #ce9178; /* strings */
+}
+
+.highlight .n, .highlight .na, .highlight .nb { 
+  color: #9cdcfe; /* variables, names */
+}
+
+.highlight .mi, .highlight .mf { 
+  color: #b5cea8; /* numbers */
+}
+
+.highlight .o { 
+  color: #d4d4d4; /* operators like + - * */
+}
+
+.highlight .c, .highlight .cm, .highlight .c1 { 
+  color: #6a9955; /* comments */
+}
+
+/* ===== Copy button ===== */
 .copy-btn {
   position: absolute;
   top: 8px;
   right: 8px;
   background: #0e639c;
-  color: #fff !important;
+  color: #fff;
   border: none;
   padding: 4px 8px;
   font-size: 12px;
   border-radius: 4px;
   cursor: pointer;
-  opacity: 0.9;
+  opacity: 0.95;
   transition: opacity 0.15s ease;
 }
 
-.copy-btn:hover {
-  opacity: 1;
-}
+.copy-btn:hover { opacity: 1; }
