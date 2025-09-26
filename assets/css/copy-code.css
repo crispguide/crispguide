@@ -1,52 +1,36 @@
+/* assets/css/copy-code.css */
 pre {
   position: relative;
-  background: #1e1e1e; /* VS Code dark */
+  background: #1e1e1e;
   color: #d4d4d4;
-  padding: 1rem 1rem 1rem 2rem;
+  padding: 1rem;
   border-radius: 8px;
   overflow-x: auto;
-  counter-reset: line;
-  font-family: "Fira Code", monospace;
+  font-family: "Fira Code", "Source Code Pro", monospace;
   font-size: 14px;
-  line-height: 1.5;
+  line-height: 1.6;
 }
 
+/* Keep code's own spans (from Rouge) intact for highlighting */
 pre code {
   display: block;
   white-space: pre;
 }
 
-pre code span {
-  display: block;
-  counter-increment: line;
-  padding-left: 0.5rem;
-}
-
-pre code span::before {
-  content: counter(line);
-  display: inline-block;
-  width: 2rem;
-  margin-left: -2rem;
-  text-align: right;
-  color: #858585;
-  user-select: none;
-}
-
+/* Copy button */
 .copy-btn {
   position: absolute;
-  top: 6px;
-  right: 6px;
-  background: #0e639c; /* VS Code blue */
+  top: 8px;
+  right: 8px;
+  background: #0e639c;
   color: #fff;
   border: none;
   padding: 4px 8px;
   font-size: 12px;
   border-radius: 4px;
   cursor: pointer;
-  opacity: 0.85;
-  transition: opacity 0.2s;
+  opacity: 0.95;
+  transition: opacity 0.15s ease;
 }
 
-.copy-btn:hover {
-  opacity: 1;
-}
+.copy-btn:hover { opacity: 1; }
