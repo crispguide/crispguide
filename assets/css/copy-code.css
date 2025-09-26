@@ -1,8 +1,7 @@
 /* Dark themed code block */
 pre {
   position: relative;
-  background: #1e1e1e !important;  /* override sky blue */
-  color: #d4d4d4 !important;
+  background: #1e1e1e !important;
   padding: 1rem;
   border-radius: 8px;
   overflow-x: auto;
